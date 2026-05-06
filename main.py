@@ -1,3 +1,5 @@
 def main():
-	print("Version B du programme")
+	print("Version A du programme")
+if __name__ == "__main__":
+    main()
 
